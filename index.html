@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UselessCorp™ - Innovating Nothing Daily</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo" id="loading-logo">
+                <h1>UselessCorp™</h1>
+                <p class="tagline">Innovating Nothing Daily</p>
+            </div>
+            
+            <div class="loading-spinner" id="loading-spinner">
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+                <div class="spinner-ring"></div>
+            </div>
+            
+            <div class="loading-messages" id="loading-messages">
+                <p id="loading-text">Initializing quantum processors...</p>
+            </div>
+            
+            <div class="loading-progress" id="loading-progress">
+                <div class="progress-bar-loading">
+                    <div id="loading-progress-fill" class="progress-fill-loading"></div>
+                </div>
+                <span id="loading-percentage">0%</span>
+            </div>
+            
+            <div class="countdown-container" id="countdown-container" style="display: none;">
+                <h1 class="countdown-number" id="countdown-number">1</h1>
+            </div>
+            
+            <div class="video-container" id="video-container" style="display: none;">
+                <img id="intro-gif" src="shaquille-o'neal-shaq.gif" alt="Loading" style="width: 100%; max-width: 600px; border-radius: 12px;">
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div id="main-content" class="main-content">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>UselessCorp™</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><button id="logout-btn" class="logout-btn">Logout</button></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Innovating Nothing Daily</h1>
+                <p class="hero-subtitle">The world's most advanced platform for achieving absolutely nothing with maximum efficiency</p>
+                <div class="hero-buttons">
+                    <button id="avoid-btn" class="btn-primary">Click Me</button>
+                    <button class="btn-secondary">Learn More</button>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" id="confusion-index">847</span>
+                    <span class="stat-label">Global Confusion Index</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="productivity-lost">23,456</span>
+                    <span class="stat-label">Productivity Lost Today</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="buttons-avoided">1,337</span>
+                    <span class="stat-label">Buttons Avoided</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title">Revolutionary Features</h2>
+                
+                <!-- Dark Mode Toggle -->
+                <div class="feature-card">
+                    <h3>Advanced Dark Mode</h3>
+                    <p>Experience the future of visual customization</p>
+                    <div class="toggle-container">
+                        <label class="toggle">
+                            <input type="checkbox" id="dark-mode-toggle">
+                            <span class="slider"></span>
+                        </label>
+                        <span id="dark-mode-status">Enable Dark Mode</span>
+                    </div>
+                </div>
+
+                <!-- Report Generator -->
+                <div class="feature-card">
+                    <h3>AI-Powered Report Generator</h3>
+                    <p>Generate comprehensive business intelligence reports</p>
+                    <button id="generate-report" class="btn-primary">Generate Important Report</button>
+                    <div id="progress-container" class="progress-container" style="display: none;">
+                        <div class="progress-bar">
+                            <div id="progress-fill" class="progress-fill"></div>
+                        </div>
+                        <p id="progress-text">Initializing...</p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="feature-card">
+                    <h3>Enterprise Contact Form</h3>
+                    <p>Connect with our solutions team</p>
+                    <form id="contact-form" class="contact-form">
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="email" placeholder="Business Email" required>
+                        <select required>
+                            <option value="">Purpose of Visit</option>
+                            <option value="demo">Request Demo</option>
+                            <option value="pricing">Pricing Inquiry</option>
+                            <option value="existential">Existential Crisis</option>
+                        </select>
+                        <button type="submit" class="btn-primary">Submit Inquiry</button>
+                    </form>
+                    <div id="form-message" class="form-message"></div>
+                </div>
+
+                <!-- IQ Slider -->
+                <div class="feature-card">
+                    <h3>Intelligence Calibration Tool</h3>
+                    <p>Optimize your cognitive performance metrics</p>
+                    <div class="slider-container">
+                        <input type="range" id="iq-slider" min="0" max="200" value="100" class="iq-slider">
+                        <div class="slider-labels">
+                            <span>0</span>
+                            <span>200</span>
+                        </div>
+                    </div>
+                    <p id="iq-display">Current IQ: Banana</p>
+                </div>
+
+                <!-- Performance Optimizer -->
+                <div class="feature-card">
+                    <h3>Performance Optimization Suite</h3>
+                    <p>Advanced system performance enhancement</p>
+                    <button id="freeze-btn" class="btn-primary">Improve Performance</button>
+                    <div id="freeze-message" class="status-message"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="dashboard">
+            <div class="container">
+                <h2 class="section-title">Real-Time Analytics Dashboard</h2>
+                
+                <!-- Server Status -->
+                <div class="dashboard-grid">
+                    <div class="dashboard-card">
+                        <h3>Server Status</h3>
+                        <div class="status-list">
+                            <div class="status-item">
+                                <span class="status-dot yellow"></span>
+                                <span>Server 1: Slightly Tired</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="status-dot red"></span>
+                                <span>Server 2: Emotionally Unavailable</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="status-dot blue"></span>
+                                <span>Database: On Vacation</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="status-dot gray"></span>
+                                <span>Cloud: Literally Cloudy</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cryptocurrency -->
+                    <div class="dashboard-card">
+                        <h3>NothingCoin (NTC)</h3>
+                        <div class="crypto-price">
+                            <span class="price" id="crypto-price">$0.00042</span>
+                            <span class="price-change" id="price-change">+0.00%</span>
+                        </div>
+                        <button id="buy-crypto" class="btn-primary">Buy Now</button>
+                    </div>
+
+                    <!-- Poll -->
+                    <div class="dashboard-card">
+                        <h3>User Feedback Poll</h3>
+                        <p>Is this website useful?</p>
+                        <div class="poll-options">
+                            <button class="poll-btn" data-option="yes">Yes</button>
+                            <button class="poll-btn" data-option="no">No</button>
+                            <button class="poll-btn" data-option="why">Why am I here?</button>
+                        </div>
+                        <div id="poll-result" class="poll-result"></div>
+                    </div>
+
+                    <!-- Live Metrics -->
+                    <div class="dashboard-card">
+                        <h3>Live Performance Metrics</h3>
+                        <div class="metrics">
+                            <div class="metric">
+                                <span class="metric-value" id="existential-crises">42</span>
+                                <span class="metric-label">Existential Crises Detected</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value" id="scroll-mode">Normal</span>
+                                <span class="metric-label">Scroll Mode</span>
+                            </div>
+                        </div>
+                        <button id="reverse-scroll" class="btn-secondary">Enable Normal Scroll (Premium)</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing">
+            <div class="container">
+                <h2 class="section-title">Enterprise Pricing Plans</h2>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h3>Starter</h3>
+                        <div class="price">$99<span>/month</span></div>
+                        <ul>
+                            <li>Basic Nothing Generation</li>
+                            <li>5 Useless Features</li>
+                            <li>Email Support (Ignored)</li>
+                            <li>99.9% Downtime SLA</li>
+                        </ul>
+                        <button class="btn-primary">Get Started</button>
+                    </div>
+                    <div class="pricing-card featured">
+                        <h3>Professional</h3>
+                        <div class="price">$299<span>/month</span></div>
+                        <ul>
+                            <li>Advanced Nothing Suite</li>
+                            <li>Unlimited Confusion</li>
+                            <li>Priority Ignorance</li>
+                            <li>Dedicated Chaos Manager</li>
+                        </ul>
+                        <button class="btn-primary">Most Popular</button>
+                    </div>
+                    <div class="pricing-card">
+                        <h3>Enterprise</h3>
+                        <div class="price">$999<span>/month</span></div>
+                        <ul>
+                            <li>Custom Nothing Solutions</li>
+                            <li>White-label Uselessness</li>
+                            <li>24/7 Confusion Support</li>
+                            <li>Existential Crisis Insurance</li>
+                        </ul>
+                        <button class="btn-primary">Contact Sales</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Notification Popup -->
+        <div id="notification" class="notification">
+            <div class="notification-content">
+                <h4>Important Update Available</h4>
+                <p>Critical system enhancement ready for deployment</p>
+                <button id="notification-btn" class="btn-primary">Install Now</button>
+            </div>
+        </div>
+
+        <!-- Overlay for freezing -->
+        <div id="freeze-overlay" class="freeze-overlay">
+            <div class="freeze-content">
+                <div class="spinner"></div>
+                <p>Optimizing Performance...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
